@@ -66,9 +66,9 @@ The program that almost made me give up was also Topic 5 Inheritance. While tryi
 - **My best program here:** [Hands-On Activity](03-Methods-and-Arrays/Hands-On%20Activity.java)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **What I learned:** What I learned was the fundamentals behind objects in Java, how to create them, and how to best use them.
+- **What was hard, and what helped:** What was hard initially was in School Coop Item where I did initially struggle with the concept of having multiple kinds of methods depending on the input parameters, but what helped was being able to practice and experiment with it until it made sense.
+- **My best program here:** [School Coop Item](04-Classes-and-Objects/School%20Coop%20Item)
 
 ### Topic 5: Inheritance
 - **What I learned:** ...
