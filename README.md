@@ -61,9 +61,9 @@ The program that almost made me give up was also Topic 5 Inheritance. While tryi
 - **My best program here:** [Turon Sales Tracker](02-Control-Structures/Looping%20Statements%20%28For%2C%20While%2C%20Do%20While%29/Turon%20Sales%20Tracker.java)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **What I learned:** I learned the next step to Java fundamentals, going from writing everything in a main method to dividing up my code into methods helped me organize my code.
+- **What was hard, and what helped:**  What was hard was initially using arrays in Grade Classificiation.java due to my unfamiliarity with the syntax, but what helped was simply practicing more both with and without a reference to become familiar with the syntax.
+- **My best program here:** [Hands-On Activity](03-Methods-and-Arrays/Hands-On%20Activity.java)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** ...
