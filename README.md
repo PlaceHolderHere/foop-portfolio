@@ -56,9 +56,9 @@ The program that almost made me give up was also Topic 5 Inheritance. While tryi
 - **My best program here:** [Samal Day Trip Budget (Hard)](01-Java-Basics/Samal%20Day%20Trip%20Budget%20%28Hard%29.java)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **What I learned:** I got a deeper dive into Java fundamentals and got a lot of useful practice with Java basics.
+- **What was hard, and what helped:** What was hard was trying to imagine how a loop runs and how many times it does in my head before it runs, but what helped me was taking my time and experimenting so I better understood how they worked.
+- **My best program here:** [Turon Sales Tracker](02-Control-Structures/Looping%20Statements%20%28For%2C%20While%2C%20Do%20While%29/Turon%20Sales%20Tracker.java)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** ...
