@@ -1,1 +1,86 @@
-# foop-portfolio
+# Stanley Y. Haw: FOOP Portfolio
+
+Hi! I'm Stanley and I am currently a Grade 12 Pre-CS learner who likes to code in his spare time.
+
+**School:** Ateneo de Davao University Senior High School
+**Course:** Fundamentals of Object-Oriented Programming (Java)
+**School Year:** 2026-2027
+
+---
+
+## About Me
+
+Hi! I'm Stanley, a Grade 12 Pre-CS student from AdDU SHS who's been coding on and off since grade 6. Nowadays I'm certainly coding a lot more than I used to, but I've always loved to code, ever since I started to learn it. I used to be uncertain about what I wanted, but over the past year or two I've certainly felt more and more sure about taking computer science in college.
+
+---
+
+## Contents
+
+- [My Programs](#my-programs)
+- [My Journey in Pre-CS](#my-journey-in-pre-cs)
+- [What I Learned in Each Topic](#what-i-learned-in-each-topic)
+- [Final Reflection](#final-reflection)
+
+---
+
+## My Programs
+
+| Folder | Hurtado tile | What's inside |
+|---|---|---|
+| [01-Java-Basics](01-Java-Basics) | Topic 1 | Variables, operators, print format, user input, WW1 and ST1 programs |
+| [02-Control-Structures](02-Control-Structures) | Topic 2 | If-else, switch, loops, nested loops, WW2 and PT1 |
+| [03-Methods-and-Arrays](03-Methods-and-Arrays) | Topic 3 | Methods and one-dimensional arrays |
+| [04-Classes-and-Objects](04-Classes-and-Objects) | Topic 4 | Classes, objects, constructors, encapsulation |
+| [05-Inheritance](05-Inheritance) | Topic 5 | Extends, super, overriding |
+
+---
+
+## My Journey in Pre-CS
+
+### Before and after
+Before this strand, I thought programming was all about knowing a lot of fun facts and bits of knowledge about computers. Now, programming for me is all about solving problems, even if the solution may seem boring or not using any cool tricks, if it works it works.
+
+### The program I'm proudest of
+The program I'm proudest of is Topic 5 Inheritence since I believe that the code was pretty good, pretty well written, and worked properly.
+
+### The program that almost made me give up
+The program that almost made me give up was also Topic 5 Inheritance. While trying to solve the problem I started making some basic mistakes and syntax errors that weren't immediately obvious by the error messages, but I took a short breather, cleared my head, and focused on solving the problem.
+
+---
+
+## What I Learned in Each Topic
+
+### Topic 1: Java Basics
+- **What I learned:** ...
+- **What was hard, and what helped:** (name the exact activity)
+- **My best program here:** [link to the file](01-Java-Basics)
+
+### Topic 2: Control Structures
+- **What I learned:** ...
+- **What was hard, and what helped:** (name the exact activity)
+- **My best program here:** [link to the file](02-Control-Structures)
+
+### Topic 3: Methods and Arrays
+- **What I learned:** ...
+- **What was hard, and what helped:** (name the exact activity)
+- **My best program here:** [link to the file](03-Methods-and-Arrays)
+
+### Topic 4: Classes and Objects
+- **What I learned:** ...
+- **What was hard, and what helped:** (name the exact activity)
+- **My best program here:** [link to the file](04-Classes-and-Objects)
+
+### Topic 5: Inheritance
+- **What I learned:** ...
+- **What was hard, and what helped:** (name the exact activity)
+- **My best program here:** [link to the file](05-Inheritance)
+
+---
+
+## Final Reflection
+
+### Did Pre-CS help me choose my college course?
+Overall, I would say that Pre-CS has helped me be a lot more certain about taking either CS or IT for college. I did have some concerns about the current state of the job market, but this year has reinforced that programming and solving problems is what I'm good at and what I love to do. 
+
+### My advice to an incoming Grade 11 Pre-CS learner
+My advice to all incoming Grade 11 Pre-CS leaners is to be open to trying lot's of new things, and don't be scared or hesitant about starting now, not tomorrow or next week, but now even if it's small steps.
