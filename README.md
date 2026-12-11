@@ -51,9 +51,9 @@ The program that almost made me give up was also Topic 5 Inheritance. While tryi
 ## What I Learned in Each Topic
 
 ### Topic 1: Java Basics
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](01-Java-Basics)
+- **What I learned:** I learned and practiced the fundamentals of Java concepts and Java syntax.
+- **What was hard, and what helped:** What was hard for me was BMI Check (Easy) because I was still unfamiliar with Java, specifically how it handled division. What helped was talking it slow and easy and thinking through the problem properly until I found a solution.
+- **My best program here:** [Samal Day Trip Budget (Hard)](01-Java-Basics/Samal Day Trip Budget (Hard).java)
 
 ### Topic 2: Control Structures
 - **What I learned:** ...
