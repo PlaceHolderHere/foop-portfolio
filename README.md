@@ -53,17 +53,17 @@ The program that almost made me give up was also Topic 5 Inheritance. While tryi
 ### Topic 1: Java Basics
 - **What I learned:** I learned and practiced the fundamentals of Java concepts and Java syntax.
 - **What was hard, and what helped:** What was hard for me was BMI Check (Easy) because I was still unfamiliar with Java, specifically how it handled division. What helped was talking it slow and easy and thinking through the problem properly until I found a solution.
-- **My best program here:** [Samal Day Trip Budget (Hard)](01-Java-Basics/Samal%20Day%20Trip%20Budget%20%28Hard%29.java)
+- **My best program here:** [Samal Day Trip Budget (Hard)](01-Java-Basics/Samal%20Day%20Trip%20Budget%20%28Hard%29/Haw.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** I got a deeper dive into Java fundamentals and got a lot of useful practice with Java basics.
 - **What was hard, and what helped:** What was hard was trying to imagine how a loop runs, specifically in Savings Goal.java, and how many times it does in my head before it runs, but what helped me was taking my time and experimenting so I better understood how they worked.
-- **My best program here:** [Turon Sales Tracker](02-Control-Structures/Looping%20Statements%20%28For%2C%20While%2C%20Do%20While%29/Turon%20Sales%20Tracker.java)
+- **My best program here:** [Turon Sales Tracker](02-Control-Structures/Looping%20Statements%20%28For%2C%20While%2C%20Do%20While%29/Turon%20Sales%20Tracker/Haw.java)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned the next step to Java fundamentals, going from writing everything in a main method to dividing up my code into methods helped me organize my code.
 - **What was hard, and what helped:**  What was hard was initially using arrays in Grade Classificiation.java due to my unfamiliarity with the syntax, but what helped was simply practicing more both with and without a reference to become familiar with the syntax.
-- **My best program here:** [Hands-On Activity](03-Methods-and-Arrays/Hands-On%20Activity.java)
+- **My best program here:** [Hands-On Activity](03-Methods-and-Arrays/Hands-On%20Activity/Haw.java)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** What I learned was the fundamentals behind objects in Java, how to create them, and how to best use them.
