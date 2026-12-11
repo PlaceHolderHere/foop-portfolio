@@ -71,9 +71,9 @@ The program that almost made me give up was also Topic 5 Inheritance. While tryi
 - **My best program here:** [School Coop Item](04-Classes-and-Objects/School%20Coop%20Item)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](05-Inheritance)
+- **What I learned:** From this topic, I learned how to use inheritance to make creating new classes easier, faster, and with less code duplication.
+- **What was hard, and what helped:** What was hard initially, particularly in School Coop Item (Inheritance), was the super() keyword and the concept of overriding functions. What helped me was having resources that explained the problem well and gave me ways to practice the concept.
+- **My best program here:** [School Coop Item (Inheritance)](05-Inheritance/School%20Coop%20Item%20%28Inheritance%29)
 
 ---
 
